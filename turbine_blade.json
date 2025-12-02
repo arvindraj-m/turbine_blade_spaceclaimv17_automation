@@ -1,0 +1,11 @@
+{
+  "hub_outerradius": 65,
+  "hub_thickness": 40,
+  "blade_length": 140,
+  "blade_angle_deg": 1,
+  "blade_twist_angle": 8,
+  "blade_count": 20,
+  "bore_radius": 40,
+  "keyway_length": 20,
+  "keyway_height": 10
+}
